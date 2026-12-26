@@ -1,0 +1,276 @@
+/* Honey Haus of Nails — J&O Studio demo
+   Palette: honey/amber + chocolate brown + cream
+   No photos — typography and color only */
+
+:root {
+  --cream: #faf4e8;
+  --cream-deep: #f3e7d3;
+  --honey: #d99a2b;
+  --amber: #b97a1a;
+  --chocolate: #3d2417;
+  --chocolate-soft: #5a3a26;
+  --ink: #2b1a10;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-weight: normal;
+  color: var(--chocolate);
+}
+
+a {
+  color: var(--amber);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  background: var(--chocolate);
+  color: var(--cream);
+  text-decoration: none;
+  padding: 0.85rem 1.9rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  transition: background 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus {
+  background: var(--amber);
+  color: #fff;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  text-align: center;
+  padding: 4.5rem 1.5rem 3.5rem;
+  background: linear-gradient(180deg, var(--cream-deep) 0%, var(--cream) 100%);
+  border-bottom: 3px solid var(--honey);
+}
+
+.hero-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.8rem;
+  color: var(--amber);
+  margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.hero-sub {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--chocolate-soft);
+  margin-top: 1rem;
+}
+
+.hero-services {
+  margin: 1.4rem 0 2.2rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--chocolate);
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.5rem 1rem;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  background: var(--honey);
+  margin: 0.9rem auto 1.8rem;
+}
+
+.section-intro {
+  color: var(--chocolate-soft);
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+/* ---------- Services ---------- */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.service-card {
+  background: #fff;
+  border: 1px solid var(--cream-deep);
+  border-top: 3px solid var(--honey);
+  border-radius: 0.5rem;
+  padding: 1.6rem 1.5rem;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.4rem;
+}
+
+.service-card p {
+  color: var(--chocolate-soft);
+}
+
+/* ---------- Signature sets ---------- */
+
+.set-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.set-card {
+  display: block;
+  text-decoration: none;
+  background: var(--chocolate);
+  border-radius: 0.5rem;
+  padding: 1.6rem 1.5rem;
+  transition: background 0.2s ease;
+}
+
+.set-card h3 {
+  color: var(--honey);
+  font-size: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.set-card p {
+  color: var(--cream);
+}
+
+.set-card:hover,
+.set-card:focus {
+  background: var(--chocolate-soft);
+}
+
+/* ---------- Booking steps ---------- */
+
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  text-align: center;
+  margin-bottom: 2.2rem;
+}
+
+.steps li {
+  background: #fff;
+  border: 1px solid var(--cream-deep);
+  border-radius: 0.5rem;
+  padding: 1.8rem 1.5rem;
+}
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: var(--honey);
+  color: var(--chocolate);
+  font-size: 1.25rem;
+  margin-bottom: 0.9rem;
+}
+
+.steps h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.steps p {
+  color: var(--chocolate-soft);
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  text-align: center;
+  margin-top: 4rem;
+  padding: 3rem 1.5rem 3.5rem;
+  background: var(--chocolate);
+  color: var(--cream);
+}
+
+.footer-name {
+  font-size: 1.5rem;
+  color: var(--honey);
+  margin-bottom: 0.4rem;
+}
+
+.footer p {
+  margin-bottom: 1.6rem;
+}
+
+.btn-footer {
+  background: var(--honey);
+  color: var(--chocolate);
+}
+
+.btn-footer:hover,
+.btn-footer:focus {
+  background: var(--cream);
+  color: var(--chocolate);
+}
+
+/* ---------- Larger screens ---------- */
+
+@media (min-width: 640px) {
+  .hero h1 {
+    font-size: 4.2rem;
+  }
+
+  .service-grid,
+  .set-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 960px) {
+  .set-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
