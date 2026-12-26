@@ -32,7 +32,7 @@ a:hover{color:var(--gold)}
 .nav-cta:hover{background:var(--gold-soft)}
 
 /* hero */
-.hero{position:relative;overflow:hidden;background-color:var(--bg-deep);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill='none' stroke='%23d99a2b' stroke-opacity='0.38'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5z'/%3E%3Cpath d='M3 24.75l10.99-6.5 11.01 6.5M13.99 39.25v10M3-.25l10.99 6.5 11.01-6.5M13.99 9.25V-.5'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse 90% 70% at 50% -10%,#3a2410 0%,var(--bg-deep) 60%);background-size:28px 49px,cover;padding:100px 0 88px;text-align:center}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse 90% 70% at 50% -10%,#3a2410 0%,var(--bg-deep) 60%);padding:100px 0 88px;text-align:center}
 .hero-inner{position:relative;z-index:2}
 .hero-eyebrow{font-size:12.5px;letter-spacing:4px;color:var(--gold);font-weight:700}
 .hero h1{font-family:var(--serif);font-size:clamp(42px,7vw,72px);line-height:1.08;font-weight:700;margin-top:20px}
@@ -49,7 +49,7 @@ a:hover{color:var(--gold)}
 .btn-large{padding:17px 38px;font-size:17px}
 
 /* honeycomb decorations */
-.comb{position:absolute;width:340px;height:340px;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill='none' stroke='%23d99a2b' stroke-opacity='0.5'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5z'/%3E%3Cpath d='M3 24.75l10.99-6.5 11.01 6.5M13.99 39.25v10M3-.25l10.99 6.5 11.01-6.5M13.99 9.25V-.5'/%3E%3C/g%3E%3C/svg%3E");background-size:28px 49px;pointer-events:none}
+.comb{position:absolute;width:340px;height:340px;opacity:.3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cg fill='none' stroke='%23d99a2b' stroke-opacity='0.45'%3E%3Cpath d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5z'/%3E%3Cpath d='M3 24.75l10.99-6.5 11.01 6.5M13.99 39.25v10M3-.25l10.99 6.5 11.01-6.5M13.99 9.25V-.5'/%3E%3C/g%3E%3C/svg%3E");background-size:28px 49px;pointer-events:none}
 .comb-a{top:-90px;left:-70px;transform:rotate(12deg)}
 .comb-b{bottom:-110px;right:-60px;transform:rotate(-8deg)}
 .comb-panel{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:34px 28px;text-align:center}
